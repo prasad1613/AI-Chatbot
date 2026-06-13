@@ -1,0 +1,6 @@
+https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands
+https://docs.docker.com/engine/reference/commandline/cli/
+https://git-scm.com/docs
+https://www.terraform.io/docs/cli/commands/index.html
+https://docs.ansible.com/ansible/latest/cli/ansible-doc.html
+https://awscli.amazonaws.com/v2/documentation/api/latest/reference/index.html
